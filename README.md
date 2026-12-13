@@ -16,6 +16,34 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+### Research
+
+**7 conference papers presented in 2026** across three international conferences (5 at IEEE TEMSMET 2026), plus **2 manuscripts under review**. Medical imaging, EEG and applied ML, with a habit of checking whether published results actually hold up.
+
+**Under review**
+
+**[MRI-RobustSeg](https://github.com/AmlanWTK/MRI-RobustSeg)** · *IEEE JBHI* — I took a reported +0.047 Dice improvement from physics-based MRI augmentation and pulled it apart. Roughly +0.032 of it was training budget. Under a controlled protocol across 10 model pairs, the augmentation *costs* 0.006 whole-tumour Dice — 95% CI [−0.008, −0.004], p = 1.2e-4, 0 of 10 pairs positive — and the deficit holds on 895 out-of-distribution subjects.
+
+**[neuro-or-noise](https://github.com/AmlanWTK/neuro-or-noise)** · *ICASSP 2027 submission* — Is gamma-band EEG measuring depression, or measuring muscle? A reproduction and artifact audit of a published 99.6%-accuracy MDD-from-EEG claim, built to separate neural signal from EMG and impedance artifacts using subject-wise validation.
+
+**Presented papers**
+
+| Paper | Venue | Certificate |
+|---|---|---|
+| BandCheck: Passband, Protocol and Artifact Diagnostics for Band-Specific EEG Classification Claims | ICECE 2026 · BUET, Dhaka · Dec 2026 | [PDF](https://amlanwtk.github.io/Portfolio/certificates/ICECE-2026_BandCheck-EEG_Certificate.pdf) |
+| Explainable Deep Learning for Bone Fracture Diagnosis in X-Ray Scans | IEEE TEMSMET 2026 · Hyderabad · Oct 2026 | [PDF](https://amlanwtk.github.io/Portfolio/certificates/TEMSMET-2026_Bone-Fracture-Diagnosis_Certificate.pdf) |
+| A Deployable Deep Learning Approach for Rapid and Accurate Malaria Parasite Detection | IEEE TEMSMET 2026 | [PDF](https://amlanwtk.github.io/Portfolio/certificates/TEMSMET-2026_Malaria-Parasite-Detection_Certificate.pdf) |
+| Trustworthy Automated Classification of Corn Leaf Diseases Using Deep Learning | IEEE TEMSMET 2026 | [PDF](https://amlanwtk.github.io/Portfolio/certificates/TEMSMET-2026_Corn-Leaf-Diseases_Certificate.pdf) |
+| Border Surveillance with Radar-Based Suspicious Activity Recognition via Transfer Learning | IEEE TEMSMET 2026 | [PDF](https://amlanwtk.github.io/Portfolio/certificates/TEMSMET-2026_Border-Surveillance-Radar_Certificate.pdf) |
+| Identifying Fraudulent Phone Calls Using Random Forest and Audio Signal Processing | IEEE TEMSMET 2026 | [PDF](https://amlanwtk.github.io/Portfolio/certificates/TEMSMET-2026_Fraudulent-Phone-Calls_Certificate.pdf) |
+| Hybrid Transfer Learning and Machine Learning for Breast Cancer Detection in MRI Scans | ICEC2NT 2026 · DY Patil COE, Pune · Sep 2026 | [PDF](https://amlanwtk.github.io/Portfolio/certificates/ICEC2NT-2026_Breast-Cancer-MRI_Certificate.pdf) |
+
+<sub>All certificates: <a href="https://amlanwtk.github.io/Portfolio/certificates/Amlan_Sarkar_Research_Certificates.zip">download as one .zip</a> · <a href="https://amlanwtk.github.io/Portfolio/#research">full research page</a></sub>
+
+<br><br>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 ### Featured work
 
 Six repositories, chosen the way an engineering lead would pick them: what it does, why it's hard, how it's built, and what you can go and inspect.
@@ -109,16 +137,6 @@ One diagram, chosen because it's the pattern that repeats across the AI work: th
 <img src="assets/status.svg" width="100%" alt="Build status: ChartWright at checkpoint 14 of 34 (41%); DTHCMS at checkpoint 11 of 160 (7%).">
 
 **[ChartWright](https://github.com/AmlanWTK/ChartWright)** is detailed under Featured work. **[DTHCMS](https://github.com/AmlanWTK/DTHCMS)** is a bilingual (বাংলা / English) clinical operating system for a diabetes, thyroid and hormone practice — Go modular monolith, Next.js web, Expo stations, append-only event ledger, PHI redaction at build time and at runtime. The checkpoint numbers are real and they update when the work does.
-
-<br>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-### Research
-
-**[MRI-RobustSeg](https://github.com/AmlanWTK/MRI-RobustSeg)** — I took a reported +0.047 Dice improvement from physics-based MRI augmentation and pulled it apart. Roughly +0.032 of it was training budget. Under a controlled protocol across 10 model pairs, the augmentation *costs* 0.006 whole-tumour Dice — 95% CI [−0.008, −0.004], p = 1.2e-4, 0 of 10 pairs positive — and the deficit holds on 895 out-of-distribution subjects. Under review at IEEE JBHI.
-
-**[neuro-or-noise](https://github.com/AmlanWTK/neuro-or-noise)** — Is gamma-band EEG measuring depression, or measuring muscle? A reproduction and artifact audit of a published 99.6%-accuracy MDD-from-EEG claim, built to separate neural signal from EMG and impedance artifacts using subject-wise validation. Companion code for an ICASSP 2027 submission.
 
 <br>
 
